@@ -1,0 +1,9 @@
+main:
+  - title: "About"
+    url: /about/
+  - title: "Resume"
+    url: /resume/
+  - title: "Work & Impact"
+    url: /work/
+  - title: "Other Media"
+    url: /speaking-writing/
